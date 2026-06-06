@@ -1,0 +1,32 @@
+# Java / Spring Boot
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# React / Vite
+**/node_modules/
+**/dist/
+
+# IDE
+.vscode/
+.idea/
+**/.idea/
+
+# Logs
+*.log
+
+# Environment Files
+.env
+.env.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Generated files
+coverage/
